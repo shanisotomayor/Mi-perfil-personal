@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Horario</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    h2 {
+      margin: 20px 0;
+      color: #333;
+    }
+
+    table {
+      width: 70%; 
+      margin: 0 auto;
+      border-collapse: collapse;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: white;
+      padding: 10px;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+
+    td {
+      padding: 12px;
+      text-align: center;
+      font-size: 13px;
+      border: 1px solid #ddd;
+    }
+
+    .desarrollo { background-color: #ffcccc; }
+    .bd { background-color: #cce5ff; }
+    .redes { background-color: #d4edda; }
+    .web { background-color: #f9e79f; }
+    .sistemas { background-color: #d1c4e9; }
+
+    td:hover {
+      transform: scale(1.03);
+      background-color: #f0f0f0;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>📅 Mi Horario de Clases</h2>
+
+  <table>
+    <tr>
+      <th>Hora</th>
+      <th>Lunes</th>
+      <th>Martes</th>
+      <th>Miércoles</th>
+      <th>Jueves</th>
+      <th>Viernes</th>
+    </tr>
+    <tr>
+      <td>7:00 - 9:00</td>
+      <td class="desarrollo">Desarrollo Exp. e Innovación<br>Lab. Cómputo 7</td>
+      <td class="bd">Base de Datos II<br>PEPIS Aula 201</td>
+      <td class="bd">Base de Datos II<br>Lab. Cómputo 4</td>
+      <td class="bd">Base de Datos II<br>Lab. Cómputo 4</td>
+      <td class="desarrollo">Desarrollo Exp. e Innovación<br>PEPIS Aula 201</td>
+    </tr>
+    <tr>
+      <td>9:00 - 11:00</td>
+      <td></td>
+      <td class="redes">Redes de Computadoras I<br>PEPIS Aula 201</td>
+      <td class="web">Programación Web<br>Lab. Cómputo 7</td>
+      <td class="sistemas">Sistemas de Información<br>PEPIS Aula 201 (9-10)</td>
+      <td class="web">Programación Web<br>Lab. Cómputo 7</td>
+    </tr>
+    <tr>
+      <td>11:00 - 1:00</td>
+      <td class="web">Programación Web<br>PEPIS Aula 201</td>
+      <td></td>
+      <td></td>
+      <td class="redes">Redes de Computadoras I<br>PEPIS Aula 201 (10-1)</td>
+      <td class="sistemas">Sistemas de Información<br>Lab. Cómputo 7</td>
+    </tr>
+  </table>
+
+  
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="sobre_mi.html">Sobre mí</a> 
+
+    </nav>
+
